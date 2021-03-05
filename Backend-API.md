@@ -1,6 +1,6 @@
 ## Authentication
 
-The service uses [Amazon Cognito] (https://aws.amazon.com/cognito/) for authenticating HTTP requests. All endpoints require authentication. 
+The service uses [Amazon Cognito](https://aws.amazon.com/cognito/) for authenticating HTTP requests. All endpoints require authentication. 
 
 ## API endpoints
 
