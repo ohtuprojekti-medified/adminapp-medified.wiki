@@ -11,3 +11,4 @@ The service uses [Amazon Cognito](https://aws.amazon.com/cognito/) for authentic
 | /api/newusers  | GET    | Returns new app users within last week. |
 | /api/cumulative | GET   | Returns all new users, cumulative, week by week. |
 | /api/activitytoday | GET | Returns user activities today. |
+| /api/retention | GET | Return retention rate / usage periods |
